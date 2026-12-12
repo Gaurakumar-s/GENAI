@@ -13,6 +13,8 @@ All 6 assignments are in this repo, one folder each. Built with Express, Gemini,
 
 ## How to run
 
+Needs Node.js 18 or newer, a Gemini API key (free at Google AI Studio) and, for 03 and 06, a Tavily API key.
+
 ```
 npm install
 cp .env.example .env
