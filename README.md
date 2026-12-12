@@ -26,6 +26,8 @@ Start any assignment with `npm run a1` ... `npm run a6`.
 - `npm run test:tools` checks the tool functions (totals, filters etc.) without calling the AI.
 - `npm run test:api` sends all the test cases from the assignment to the servers that are running. You can also do `npm run test:api -- 4` for one assignment.
 - Outputs are saved in `tests/results/`. The server terminal prints `[tool]` lines whenever a tool runs.
+- `node tests/send.js <assignment> <case>` sends one test case and prints it (used for the screenshots).
+- Screenshots of every test case and of each server log are in `tests/screenshots/`. `Week1.postman_collection.json` has all the requests for Postman.
 
 Note: the free Gemini key has a per-minute limit, so the test script waits 15 seconds between requests.
 

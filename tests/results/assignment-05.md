@@ -27,7 +27,7 @@ Request:
 
 HTTP 200
 ```
-You spent INR 2,200 on food this month.
+You spent INR 2,200 on food this month across 3 transactions.
 ```
 
 ## Highest category
@@ -41,7 +41,7 @@ Request:
 
 HTTP 200
 ```
-Your highest spending category is shopping, with a total of INR 5,500.
+Your highest spending category is **shopping**, with a total of **INR 5,500**.
 ```
 
 ## Remaining budget
@@ -55,7 +55,7 @@ Request:
 
 HTTP 200
 ```
-You have INR 6,500 remaining in your monthly budget (out of INR 20,000 total budget, with INR 13,500 spent).
+You have **INR 6,500** remaining out of your monthly budget of **INR 20,000** (total spent so far: **INR 13,500**).
 ```
 
 ## Extra 8,000
@@ -69,7 +69,9 @@ Request:
 
 HTTP 200
 ```
-You currently have INR 6,500 remaining in your budget. Spending an additional INR 8,000 would exceed your monthly budget of INR 20,000 by INR 1,500, so it doesn't fit right now.
+You currently have INR 6,500 remaining in your budget, and you've spent INR 13,500 out of your INR 20,000 monthly budget. 
+
+Spending another INR 8,000 would exceed your budget by INR 1,500 (leaving you with a negative balance of INR -1,500), so it doesn't fit in your budget right now!
 ```
 
 ## Reduce expenses
@@ -83,16 +85,17 @@ Request:
 
 HTTP 200
 ```
-Based on your spending breakdown, here is how your expenses are distributed:
+Here is your expense breakdown for this month, ordered from highest to lowest:
 
-- **Shopping**: INR 5,500 (your highest category)
+- **Shopping**: INR 5,500
 - **Food**: INR 2,200
 - **Entertainment**: INR 2,200
 - **Travel**: INR 1,800
 - **Utilities**: INR 1,800
 
-### Saving Suggestions
-Since shopping is your highest expense category, trimming back on non-essential purchases there would be the quickest way to lower your overall spending. You could also look at small reductions in your food and entertainment budgets (both at INR 2,200) by cooking at home more often or choosing free or low-cost entertainment options.
+### Saving Tips:
+- Since **shopping** is your highest expense (INR 5,500), you could try setting a strict monthly limit for non-essential purchases or waiting 48 hours before buying items in your cart.
+- You are spending equally on **food** (INR 2,200) and **entertainment** (INR 2,200). Look for free entertainment options or try cooking more meals at home to trim these down.
 ```
 
 ## Rent
@@ -121,8 +124,7 @@ Request:
 HTTP 200
 ```
 You are spending the most money on **shopping** (INR 5,500). 
-
-Out of your monthly budget of INR 20,000, you have **INR 6,500** left (total spent is INR 13,500).
+Your remaining budget for the month is **INR 6,500** (out of a total monthly budget of INR 20,000, with total spending at INR 13,500).
 ```
 
 ## Empty prompt (400)
